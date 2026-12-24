@@ -72,6 +72,14 @@ export const sponsors: Sponsor[] = [
     url: "https://www.bender.de/en/",
     tier: "partner",
   },
+  {
+    name: "APEX Labs",
+    logo: "/logos/apexlabs-logo-white.svg",
+    description:
+      "APEX Labs builds motorsport and vehicle engineering software for lap time simulation, battery pack design, suspension kinematics, and braking analysis. Its suite — including APEX VELOX, APEX CELL, APEX KINEMATICS, and APEX STOP — helps engineers model, validate, and optimise race car performance.",
+    url: "https://apexlabspro.com/",
+    tier: "partner",
+  },
 ];
 
 // Scrolling logo strip (unchanged)
@@ -85,4 +93,5 @@ export const stripSponsors: StripSponsor[] = [
   { name: "SRTI Park SoiLab", src: "/logos/soilab.webp" },
   { name: "American University of Sharjah", src: "/logos/aus.webp" },
   { name: "Bender", src: "/logos/bender.webp" },
+  { name: "APEX Labs", src: "/logos/apexlabs-logo-white.svg" },
 ];
